@@ -414,7 +414,6 @@
 - [yajra/laravel-datatables-demo](https://github.com/yajra/laravel-datatables-demo) - Laravel Datatables Package Demo App
 - [marcanuy/jekyll-multilanguage](https://github.com/marcanuy/jekyll-multilanguage) - A multilanguage Jekyll site without plugins
 - [harvesthq/chosen](https://github.com/harvesthq/chosen) - Deprecated - Chosen is a library for making long, unwieldy select boxes more friendly.
-- [vanderlee/colorpicker](https://github.com/vanderlee/colorpicker) - Colorpicker in jQueryUI style. Themeroller look & feel. Multiple color spaces, input/output formats, controls. Check the demo...
 - [cangokceaslan/FastCrop.js](https://github.com/cangokceaslan/FastCrop.js) - Fast crop and resize images using only JavaScript.
 - [tayfunerbilen/prototurk.com](https://github.com/tayfunerbilen/prototurk.com) - Web dilleri ve teknolojileriyle ilgili referanslar JSON formatında ve Türkçe olarak hazırlanmaktadır.
 - [efe/soyadi](https://github.com/efe/soyadi) - Mevlüt Uysal'ın ünlü algoritması.
@@ -548,6 +547,7 @@
 - [Nodws/bootstrap4-tagsinput](https://github.com/Nodws/bootstrap4-tagsinput) - jQuery tags input plugin based on Twitter Bootstrap 4
 - [kandebonfim/show-your-terms](https://github.com/kandebonfim/show-your-terms) - Simple demos of your applications' terminal commands.
 - [BoostIO/BoostNote-Legacy](https://github.com/BoostIO/BoostNote-Legacy) - This repository is outdated and new Boost Note app is available! We've launched a new Boost Note app which supports real-time collaborative writing. https://github.com/BoostIO/BoostNote-App
+- [vanderlee/colorpicker](https://github.com/vanderlee/colorpicker) - Colorpicker in jQueryUI style. Themeroller look & feel. Multiple color spaces, input/output formats, controls. Check the demo...
 - [itsjavi/bootstrap-colorpicker](https://github.com/itsjavi/bootstrap-colorpicker) - Bootstrap Colorpicker is a modular color picker plugin for Bootstrap.
 - [wenzhixin/bootstrap-table](https://github.com/wenzhixin/bootstrap-table) - An extended table for integration with some of the most widely used CSS frameworks. (Supports Bootstrap, Semantic UI, Bulma, Material Design, Foundation, Vue.js)
 - [jdewit/bootstrap-timepicker](https://github.com/jdewit/bootstrap-timepicker) - [Deprecated] A simple timepicker component for Twitter Bootstrap
