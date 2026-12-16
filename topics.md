@@ -2329,7 +2329,7 @@
 - [gdbinit/EFISwissKnife](https://github.com/gdbinit/EFISwissKnife) - An IDA plugin to improve (U)EFI reversing
 - [MrDStar/egpusetup](https://github.com/MrDStar/egpusetup) - An OpenRC script for the setup of an external GPU on laptops that support it.
 - [Hujjat/vue-shop](https://github.com/Hujjat/vue-shop) - Learn to Build E-Commerce Web App with Vuejs and Firebase.
-- [yajra/laravel-datatables-demo](https://github.com/yajra/laravel-datatables-demo) - Laravel Datatables Package Demo App
+- [yajra/laravel-datatables-demo](https://github.com/yajra/laravel-datatables-demo) - Laravel DataTables Package Demo App
 - [erenmustafaozdal/turkey-address-bank](https://github.com/erenmustafaozdal/turkey-address-bank) - Laravel seed class and SQL file address of the Turkey
 - [1000hz/bootstrap-validator](https://github.com/1000hz/bootstrap-validator) - A user-friendly HTML5 form validation jQuery plugin for Bootstrap 3
 - [bradtraversy/vanillawebprojects](https://github.com/bradtraversy/vanillawebprojects) - Mini projects built with HTML5, CSS & JavaScript. No frameworks or libraries
