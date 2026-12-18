@@ -1980,6 +1980,7 @@
 
 ## others 
 
+- [cjpais/Handy](https://github.com/cjpais/Handy) - A free, open source, and extensible speech-to-text application that works completely offline.
 - [legendary-gl/legendary](https://github.com/legendary-gl/legendary) - Legendary - A free and open-source replacement for the Epic Games Launcher
 - [ThirteenAG/GTAIV.EFLC.FusionFix](https://github.com/ThirteenAG/GTAIV.EFLC.FusionFix) - This project aims to fix or address some issues in Grand Theft Auto IV: The Complete Edition
 - [alpha-liu-01/UTDeck](https://github.com/alpha-liu-01/UTDeck) - Windows and Linux games on an Ubuntu Touch phone, like on a Steam Deck. Your Steam library and your own games, with a controller or touch, on a phone that stays a phone.
@@ -2761,7 +2762,7 @@
 - [Falldog/pyconcrete](https://github.com/Falldog/pyconcrete) - Protect your python script, encrypt it as .pye and decrypt when import it
 - [pyca/cryptography](https://github.com/pyca/cryptography) - cryptography is a package designed to expose cryptographic primitives and recipes to Python developers.
 - [sammchardy/python-binance](https://github.com/sammchardy/python-binance) - Binance Exchange API python implementation for automated trading
-- [Cryptolens/cryptolens-python](https://github.com/Cryptolens/cryptolens-python) - Cryptolens Client API for Python
+- [Cryptolens/cryptolens-python](https://github.com/Cryptolens/cryptolens-python) - Devolens (formerly Cryptolens) Client API for Python
 - [dashingsoft/pyarmor](https://github.com/dashingsoft/pyarmor) - A tool used to obfuscate python scripts, bind obfuscated scripts to fixed machine or expire obfuscated scripts.
 - [kivymd/KivyMD](https://github.com/kivymd/KivyMD) - KivyMD is a collection of Material Design compliant widgets for use with Kivy, a framework for cross-platform, touch-enabled graphical applications. https://youtube.com/c/KivyMD https://twitter.com/Ki
 - [man-c/pycoingecko](https://github.com/man-c/pycoingecko) - Python wrapper for the CoinGecko API
