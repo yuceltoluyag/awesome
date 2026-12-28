@@ -1177,6 +1177,7 @@
 
 ## QML 
 
+- [Darkkal44/qylock](https://github.com/Darkkal44/qylock) - A cozy collection of sddm-themes & quickshell lockscreen setups.
 - [EricKotato/sddm-slice](https://github.com/EricKotato/sddm-slice) - Simple dark SDDM theme with many customization options.
 
 ## Rich Text Format 
