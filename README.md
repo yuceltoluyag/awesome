@@ -697,7 +697,6 @@
 - [eser/vscode-one-dark-pro-monokai-darker](https://github.com/eser/vscode-one-dark-pro-monokai-darker) - A Darker One Dark Pro variation with Monokai scheme
 - [docsifyjs/awesome-docsify](https://github.com/docsifyjs/awesome-docsify) - 💖 A curated list of awesome things related to docsify
 - [deviantfero/wpgtk-colorschemes](https://github.com/deviantfero/wpgtk-colorschemes) - :earth_americas: A community driven repository to submit and share colorschemes for wpgtk
-- [wstam88/rofi-emoji-lists](https://github.com/wstam88/rofi-emoji-lists) - Emoji list for rofi  🌈🍄🦄🐟🐺
 - [onur-ozkan/vscode-deepdark-material](https://github.com/onur-ozkan/vscode-deepdark-material) - A clean dark material theme for Visual Studio Code Editor
 - [pouyadarabi/Instagram_SSL_Pinning](https://github.com/pouyadarabi/Instagram_SSL_Pinning) - Bypassing SSL Pinning in Instagram Android App
 - [asilbalaban/Developer-Bloglari](https://github.com/asilbalaban/Developer-Bloglari) - Sizin takip ettiğiniz veya kendi blogunuz varsa pull request gönderin lütfen.
